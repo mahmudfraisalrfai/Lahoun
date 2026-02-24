@@ -1,0 +1,7 @@
+{
+  "name": "Lahoun Travel - Smart Booking Service",
+  "description": "A futuristic, AI-powered B2C booking platform for hotels, eSIMs, and smart travel planning.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
