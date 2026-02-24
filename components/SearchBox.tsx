@@ -91,13 +91,14 @@ const SearchBox: React.FC = () => {
             <div className="relative">
               <select 
                 className="w-full bg-slate-50 border border-slate-200 rounded-xl px-4 py-3 text-slate-900 appearance-none focus:outline-none focus:ring-2 focus:ring-purple-500 transition-all cursor-pointer"
+                value={adults}
                 onChange={(e) => {
                   const val = parseInt(e.target.value);
                   setAdults(val);
                 }}
               >
                 <option value="1">1 Adult</option>
-                <option value="2" selected>2 Adults</option>
+                <option value="2">2 Adults</option>
                 <option value="3">3 Adults</option>
                 <option value="4">4 Adults</option>
               </select>
